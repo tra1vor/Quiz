@@ -1,0 +1,14 @@
+﻿body {
+    background-color: #f8f9fa;
+}
+
+#question {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+#timer {
+    font-size: 1.2rem;
+    color: red;
+    font-weight: bold;
+}

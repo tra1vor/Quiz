@@ -1,0 +1,85 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\game.css",
+      "PackagePath": "staticwebassets\\game.css"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\game.html",
+      "PackagePath": "staticwebassets\\game.html"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\game.js",
+      "PackagePath": "staticwebassets\\game.js"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\index.css",
+      "PackagePath": "staticwebassets\\index.css"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\index.js",
+      "PackagePath": "staticwebassets\\index.js"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\login.css",
+      "PackagePath": "staticwebassets\\login.css"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\login.html",
+      "PackagePath": "staticwebassets\\login.html"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\login.js",
+      "PackagePath": "staticwebassets\\login.js"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\profile.css",
+      "PackagePath": "staticwebassets\\profile.css"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\profile.html",
+      "PackagePath": "staticwebassets\\profile.html"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\profile.js",
+      "PackagePath": "staticwebassets\\profile.js"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\register.css",
+      "PackagePath": "staticwebassets\\register.css"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\register.html",
+      "PackagePath": "staticwebassets\\register.html"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\register.js",
+      "PackagePath": "staticwebassets\\register.js"
+    },
+    {
+      "Id": "C:\\Users\\nikit\\Desktop\\gh\\MathQuizApi\\MathQuizApi\\wwwroot\\styles.css",
+      "PackagePath": "staticwebassets\\styles.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MathQuizApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MathQuizApi.props",
+      "PackagePath": "build\\MathQuizApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MathQuizApi.props",
+      "PackagePath": "buildMultiTargeting\\MathQuizApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MathQuizApi.props",
+      "PackagePath": "buildTransitive\\MathQuizApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

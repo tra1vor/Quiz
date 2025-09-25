@@ -1,0 +1,12 @@
+﻿body {
+    background-color: #f8f9fa;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+#top-players {
+    max-width: 600px;
+    margin: 0 auto;
+}
